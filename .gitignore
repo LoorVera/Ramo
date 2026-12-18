@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+
+# Salida intermedia de pygbag; el sitio publicado vive en docs/
+web-src/build/

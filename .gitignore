@@ -3,3 +3,6 @@ __pycache__/
 
 # Salida intermedia de pygbag; el sitio publicado vive en docs/
 web-src/build/
+
+# ZIP sobrante generado al comprimir la carpeta html2app completa
+html2app.zip

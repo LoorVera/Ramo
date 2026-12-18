@@ -73,7 +73,10 @@ def main():
 
     if ZIP.exists():
         ZIP.unlink()
-    with zipfile.ZipFile(ZIP, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+    # Nivel 9: el plan gratuito de html2app limita el ZIP a 10 MB.
+    with zipfile.ZipFile(
+        ZIP, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9
+    ) as zf:
         for path in sorted(WWW.rglob("*")):
             if path.is_file():
                 zf.write(path, path.relative_to(WWW).as_posix())

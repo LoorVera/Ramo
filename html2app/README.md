@@ -4,7 +4,7 @@ Contenido listo para convertir el juego en una app Android con <https://app.html
 
 ## Qué subir
 
-Sube **`RamoLirios3D_html2app.zip`**. Dentro del ZIP, `index.html` está en la raíz y todas las rutas son relativas, que es lo que espera html2app.
+Sube **`RamoLirios3D_html2app.zip`** (9.416.144 bytes ≈ 9,42 MB; entra en el límite de 10 MB del plan gratuito). Dentro del ZIP, `index.html` está en la raíz y todas las rutas son relativas, que es lo que espera html2app.
 
 La carpeta `www/` es el mismo contenido sin comprimir, por si prefieres comprimirla tú. Se regenera con:
 

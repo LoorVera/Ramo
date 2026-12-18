@@ -225,6 +225,13 @@ def main():
         "browserfs",
     )
 
+    # Insertar los controles una sola vez. `</body>` sigue presente después de
+    # insertarlos, así que quitar primero cualquier copia anterior evita
+    # duplicados al reejecutar el script.
+    bloque = WEB_CONTROLS.strip("\n")
+    while bloque in html:
+        html = html.replace(bloque, "", 1)
+    html = html.replace("\n\n\n</body>", "\n</body>")
     html = replace_once(html, "</body>", WEB_CONTROLS + "\n</body>", "controles web")
 
     if "https://pygame-web.github.io" in html:

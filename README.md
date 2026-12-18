@@ -17,6 +17,8 @@ Detalles de despliegue y controles: [`web-src/DEPLOY.md`](web-src/DEPLOY.md).
 
 Paquete descargable: [`docs/RamoLirios3D_Web.zip`](docs/RamoLirios3D_Web.zip).
 
+Para generar el APK con html2app: [`html2app/`](html2app/) contiene `RamoLirios3D_html2app.zip` listo para subir a <https://app.html2app.dev/>.
+
 ## Versión de escritorio
 
 - `ramo_lirios_3d.py` — código original (PyGame).
